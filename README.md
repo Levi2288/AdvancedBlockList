@@ -1,6 +1,6 @@
 # AdvancedBlockList
 
-- Current Host List Contains ```2873367``` domains, IP addresses and DNS servers
+- Current Host List Contains ```2873257``` domains, IP addresses and DNS servers
 - :star: Stars are always appreciated.
 - If u use my list please give credit
 
